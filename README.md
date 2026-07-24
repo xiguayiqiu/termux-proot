@@ -1,6 +1,9 @@
 # Termux-proot
 
 在 Termux 中通过 proot 运行 Linux 发行版（如 Alpine）的启动脚本。
+- 让你可以摆脱proot-distro的固定化发行版
+- 你可以制作任何发行版的rootfs进行启动
+- **如果有问题请及时与我issues~**
 
 ## 使用
 
@@ -23,9 +26,3 @@
 
 - [Termux](https://termux.com/)
 - [proot](https://github.com/termux/proot)（脚本会自动安装）
-
-## 目录结构
-
-- `start.sh` — 启动脚本
-- `README.md` — 本文件
-- `alpine/` — Alpine rootfs（示例）
